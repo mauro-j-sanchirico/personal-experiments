@@ -6,6 +6,7 @@ Personal monorepo for experiments, research, and prototyping.
 
 A number of memos and technical notes on topics of interest are hosted here.
 
+- [Exact Taylor Remainders](https://mauro-j-sanchirico.github.io/personal-experiments/memos/exact_taylor_remainders/main.pdf)
 - [Hamming's Proof of Noise Growth Under Application of the Discrete Derivative](https://mauro-j-sanchirico.github.io/personal-experiments/memos/discrete_derivatives/discrete_derivatives.pdf)
 - [Building Intuition for the Pseudoinverse and SVD via Optimization](https://mauro-j-sanchirico.github.io/personal-experiments/memos/pseudoinverse_and_svd/pseudoinverse_and_svd.pdf)
 - [Example Markdown](https://mauro-j-sanchirico.github.io/personal-experiments/memos/example_memo_markdown/example_memo_markdown.pdf)
