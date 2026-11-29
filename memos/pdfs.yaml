@@ -1,4 +1,5 @@
 pdfs:
+  - exact_taylor_remainders/main.ipynb
   - discrete_derivatives/discrete_derivatives.ipynb
   - pseudoinverse_and_svd/pseudoinverse_and_svd.md
   - example_memo_markdown/example_memo_markdown.md
